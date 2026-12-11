@@ -1,0 +1,4 @@
+*.so
+*.pak
+source_sizes.txt
+__pycache__/
