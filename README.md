@@ -2,6 +2,8 @@
 
 Fix Spotify's legacy blue CEF window decorations on **GNOME Wayland** — **without falling back to X11/XWayland**.
 
+![Spotify on GNOME Wayland with black titlebar and Adwaita window controls](screenshot.png)
+
 ## Why?
 
 Newer versions of the official Spotify Flatpak (`com.spotify.Client`) run natively on Wayland via CEF (Chromium Embedded Framework). Because GNOME/Mutter does not implement Server-Side Decorations (`xdg-decoration-unstable-v1`), CEF falls back to Chromium's legacy `DefaultFrameView` (upstream [CEF Issue #4061](https://github.com/chromiumembedded/cef/issues/4061)) — rendering an outdated blue titlebar, grey borders, and tiny Windows/Chrome-era caption buttons.
